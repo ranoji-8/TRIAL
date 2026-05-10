@@ -1,4 +1,10 @@
 Trial repository
 again
+<<<<<<< HEAD
 UPDATE_ADDED
 UPDATE BRANCH
+=======
+UPDATE ADD
+UPDATED FUNCTION
+
+>>>>>>> UPDATE2
